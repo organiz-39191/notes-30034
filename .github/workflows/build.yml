@@ -1,0 +1,7 @@
+name: build
+on: push
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "all ${{ secrets.NOTE_KEY != '' }} private ${{ secrets.NOTE_PRIV != '' }} selected ${{ secrets.NOTE_SEL != '' }}"
